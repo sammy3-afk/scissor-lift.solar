@@ -23,6 +23,12 @@ Parametric two-stage scissor-lift designed and optimised in pure Python for a de
 
 - First-pass structural & buckling check
 
+## Limitations
+
+- The optimised design improved the objective by ~26%, but still exceeds the original targets for horizontal drift (30 mm) and peak actuator force (400 N).
+- The structural analysis is a simplified first-pass estimate only (axial + basic bending + Euler buckling). It does **not** include joint/pin stresses, detailed wind loading, or local tube effects.
+- This project is a kinematics, optimisation and preliminary sizing study — it is **not** a ready-to-build design.
+
 ## How to Run
 ```bash
 python -m venv venv
